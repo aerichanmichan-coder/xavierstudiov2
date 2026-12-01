@@ -10,8 +10,8 @@ android {
 
     defaultConfig {
         applicationId = "com.xavierstudio.app"
-        minSdk = 21          // Android 5.0 ke atas
-        targetSdk = 36       // syarat Google Play (app baru & update sejak 31 Agu 2026)
+        minSdk = 21
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0.0"
     }
